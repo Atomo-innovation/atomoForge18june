@@ -1,0 +1,89 @@
+{
+  "models": {
+    "person": {
+      "inferenceRunning": true,
+      "confidence": 0.72,
+      "fpsRate": 15,
+      "resolution": "1920x1080",
+      "assignedCameraIds": [],
+      "zones": [
+        {
+          "id": "zone-1",
+          "name": "Main gate perimeter",
+          "enabled": true
+        },
+        {
+          "id": "zone-2",
+          "name": "Lobby entry",
+          "enabled": true
+        }
+      ],
+      "alerts": {
+        "intrusion-perimeter": true,
+        "loitering": true,
+        "motion-dock": false
+      }
+    },
+    "fire-smoke": {
+      "inferenceRunning": false,
+      "confidence": 0.19,
+      "fpsRate": 12,
+      "resolution": "1920x1080",
+      "assignedCameraIds": [],
+      "zones": [
+        {
+          "id": "zone-1",
+          "name": "Warehouse bay",
+          "enabled": true
+        }
+      ],
+      "alerts": {
+        "fire-smoke-alert": true,
+        "intrusion-perimeter": false
+      }
+    },
+    "face": {
+      "inferenceRunning": true,
+      "confidence": 0.8,
+      "fpsRate": 10,
+      "resolution": "1280x720",
+      "assignedCameraIds": [],
+      "zones": [
+        {
+          "id": "zone-1",
+          "name": "Reception desk",
+          "enabled": true
+        }
+      ],
+      "alerts": {
+        "face-watchlist": true,
+        "loitering": false
+      }
+    },
+    "safety": {
+      "inferenceRunning": true,
+      "confidence": 0.75,
+      "fpsRate": 14,
+      "resolution": "1920x1080",
+      "assignedCameraIds": [
+        "cam-2"
+      ],
+      "zones": [
+        {
+          "id": "zone-1",
+          "name": "Loading dock",
+          "enabled": true
+        },
+        {
+          "id": "zone-2",
+          "name": "Hard hat zone",
+          "enabled": true
+        }
+      ],
+      "alerts": {
+        "ppe-missing": true,
+        "intrusion-perimeter": false
+      }
+    }
+  }
+}

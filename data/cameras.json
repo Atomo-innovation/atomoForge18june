@@ -1,0 +1,42 @@
+{
+  "cameras": [
+    {
+      "id": "cam-1",
+      "name": "North Gate",
+      "type": "rtsp",
+      "status": "online",
+      "location": "Building A",
+      "zoneFloor": "Ground",
+      "department": "Security",
+      "group": "Perimeter",
+      "resolution": "1920x1080",
+      "fpsLimit": 25,
+      "aiModels": [],
+      "recording": true,
+      "alertRules": [
+        "intrusion-perimeter"
+      ],
+      "createdAt": "2026-06-10T08:00:00.000Z"
+    },
+    {
+      "id": "cam-2",
+      "name": "Loading Dock",
+      "type": "onvif",
+      "status": "online",
+      "location": "Warehouse",
+      "zoneFloor": "Bay 3",
+      "department": "Logistics",
+      "group": "Operations",
+      "resolution": "1280x720",
+      "fpsLimit": 20,
+      "aiModels": [
+        "reid-tracking"
+      ],
+      "recording": true,
+      "alertRules": [
+        "motion-dock"
+      ],
+      "createdAt": "2026-06-11T10:30:00.000Z"
+    }
+  ]
+}
